@@ -1,8 +1,10 @@
-# Deine Daten in SPOTTR 1.4.0
+# Deine Daten in SPOTTR 1.5.0
 
 ## Was bleibt auf dem Handy?
 
 SPOTTR führt die Bilderkennung direkt auf dem Gerät aus. Die Android-App hat keine Internetberechtigung und benötigt kein Konto. Die einzige angeforderte Berechtigung ist die Kamera. Sie wird für die Aufnahme eines Fotos angefragt. Alternativ kannst du ein einzelnes Bild über die Android-Dateiauswahl auswählen.
+
+Das optionale Dauerlicht läuft nur während des geöffneten Kamera-Scanners. Der Schalter startet ausgeschaltet. Die App speichert diese Einstellung nicht und braucht dafür keine weitere Berechtigung.
 
 Erst beim Speichern übernimmt SPOTTR ein Foto in die Garage. Dort liegen eine JPEG-Datei und die Angaben zum Fahrzeug im privaten App-Speicher. Dazu gehören das Datum und optional Ort, Notizen, Favoriten oder Schätzwert. SPOTTR liest deinen GPS-Standort nicht aus. Importierte Bilder können vorhandene Metadaten enthalten. Kennzeichen und Gesichter bleiben sichtbar.
 

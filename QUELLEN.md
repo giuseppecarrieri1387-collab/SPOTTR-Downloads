@@ -8,6 +8,14 @@ Der Grundkatalog basiert auf dem [Car Specification Dataset 1945–2020 von Jaha
 
 Die gekürzten Artikeltexte stammen aus der deutschsprachigen Wikipedia. Sie stehen unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Zu den Texten in der App können die jeweilige Artikelversion und die Autoren über die Versionsgeschichte aufgerufen werden.
 
+### Ergänzungen in Katalog 3
+
+Die Angaben zum Daily 4x4 beziehen sich auf das [3,0-Liter-Fahrgestell mit 176 PS](https://www.iveco.com/germany/Reisemobil/Daily-4x4). IVECO bietet auch andere [4x4-Aufbauten](https://www.iveco.com/germany/Daily/Daily-4x4) an. Die zulässige Gesamtmasse ist eine andere Größe als das Leergewicht. Unbekannte Werte bleiben leer.
+
+Weitere Herstellerangaben stammen von IVECO für [Daily](https://www.iveco.com/germany/Daily/Daily-Kastenwagen), [eDaily](https://www.iveco.com/germany/eDAILY/eDAILY-Kastenwagen), [Eurocargo](https://www.iveco.com/germany/Eurocargo/Eurocargo-4x4) und [S-Way](https://www.iveco.com/germany/S-Way/S-Way-Sattelzugmaschine). Die Leistung des eDaily ist aus 140 kW in metrische PS umgerechnet und gerundet.
+
+Zum Abgleich der Varianten dienten unter anderem die technischen Daten der deutschsprachigen Wikipedia zu [Sprinter](https://de.wikipedia.org/wiki/Mercedes-Benz_Sprinter), [Unimog](https://de.wikipedia.org/wiki/Mercedes-Benz_Unimog), [Crafter](https://de.wikipedia.org/wiki/VW_Crafter), [TGE](https://de.wikipedia.org/wiki/MAN_TGE), [Transit](https://de.wikipedia.org/wiki/Ford_Transit), [Transit Custom](https://de.wikipedia.org/wiki/Ford_Transit_Custom), [Master](https://de.wikipedia.org/wiki/Renault_Master), [Movano](https://de.wikipedia.org/wiki/Opel_Movano) sowie [Ducato, Boxer und Jumper](https://de.wikipedia.org/wiki/Fiat_Ducato). Die neuen Kurztexte wurden für SPOTTR verfasst.
+
 ## Bilderkennung und Software
 
 SPOTTR verwendet [OpenAI CLIP ViT-B/16 in der ONNX-Fassung von Xenova](https://huggingface.co/Xenova/clip-vit-base-patch16) mit ONNX Runtime. Die Lizenztexte für die verwendeten Komponenten sind in den APKs enthalten und über **Einstellungen → Daten und Lizenzen** zugänglich.
