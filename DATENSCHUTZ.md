@@ -1,0 +1,26 @@
+# Deine Daten in SPOTTR 1.4.0
+
+## Was bleibt auf dem Handy?
+
+SPOTTR führt die Bilderkennung direkt auf dem Gerät aus. Die Android-App hat keine Internetberechtigung und benötigt kein Konto. Die einzige angeforderte Berechtigung ist die Kamera. Sie wird für die Aufnahme eines Fotos angefragt. Alternativ kannst du ein einzelnes Bild über die Android-Dateiauswahl auswählen.
+
+Erst beim Speichern übernimmt SPOTTR ein Foto in die Garage. Dort liegen eine JPEG-Datei und die Angaben zum Fahrzeug im privaten App-Speicher. Dazu gehören das Datum und optional Ort, Notizen, Favoriten oder Schätzwert. SPOTTR liest deinen GPS-Standort nicht aus. Importierte Bilder können vorhandene Metadaten enthalten. Kennzeichen und Gesichter bleiben sichtbar.
+
+Bei einem eigenen Scanton speichert die App eine lokale Kopie der ausgewählten Audiodatei. „SPOTTR-Ton wiederherstellen“ löscht die Kopie.
+
+## Wann kommen andere Dienste ins Spiel?
+
+- Bei einem Download auf GitHub gelten die [Datenschutzhinweise von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+- Bei Bildern oder Sicherungen aus einem Cloudspeicher kann die ausgewählte Dateien-App den Anbieter kontaktieren.
+- Bei einer externen Recherche zeigt SPOTTR die Zieladresse vor der Übergabe an. Wenn du bestätigst, kann der Browser die Adresse und Suchbegriffe wie Marke und Modell an die jeweilige Website übermitteln. SPOTTR übergibt weder Fotos noch Notizen an den Browser.
+- Beiträge im öffentlichen GitHub-Repository können alle lesen. Bitte verwende für Fehlermeldungen Beispieldaten.
+
+## Was kannst du selbst steuern?
+
+**Bildschirmschutz** ist bei einer frischen Installation standardmäßig aktiv. Unter „Einstellungen → Zugriffe und Updates“ kannst du ihn ändern. Eine vorhandene Einstellung bleibt beim Update erhalten. Der Schutz ersetzt keine Gerätesperre.
+
+**Sicherung** erstellst du unter „Einstellungen → Mit Passwort sichern“. Die exportierte .spottr-Datei enthält Fotos und Angaben in verschlüsselter Form. Bewahre das Passwort getrennt auf. Ohne Passwort ist eine Wiederherstellung nicht möglich. Der gewählte Speicherort kann Dateiname, Zeitpunkt und Größe sehen. Die Verschlüsselung des Exports ist von der lokalen Speicherung in Android getrennt.
+
+**Wiederherstellung** findest du unter „Sicherung öffnen“. Die App überspringt vorhandene Fahrzeug-IDs. Alte JSON-Exporte enthalten persönliche Daten im Klartext und werden durch das Update nicht automatisch verschlüsselt.
+
+**Löschen** ist in der jeweiligen Fahrzeugansicht möglich. Originale in deiner Galerie und frühere Exporte verwaltest du getrennt. Bei einer Deinstallation gehen die lokalen App-Daten verloren.
