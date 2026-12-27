@@ -1,14 +1,24 @@
-# Deine Daten in SPOTTR 1.6.0
+# Deine Daten in SPOTTR 1.7.0
 
 ## Was bleibt auf dem Handy?
 
-SPOTTR führt die Bilderkennung direkt auf dem Gerät aus. Die Android-App hat keine Internetberechtigung und benötigt kein Konto. Die einzige angeforderte Berechtigung ist die Kamera. Sie wird für die Aufnahme eines Fotos angefragt. Alternativ kannst du ein einzelnes Bild über die Android-Dateiauswahl auswählen.
+SPOTTR führt die Bilderkennung direkt auf dem Gerät aus. Du brauchst kein Konto. Die Kameraberechtigung wird für die Aufnahme eines Fotos angefragt. Alternativ kannst du ein einzelnes Bild über die Android-Dateiauswahl auswählen.
 
 Das optionale Dauerlicht läuft nur während des geöffneten Kamera-Scanners. Der Schalter startet ausgeschaltet. Die App speichert diese Einstellung nicht und braucht dafür keine weitere Berechtigung.
 
 Erst beim Speichern übernimmt SPOTTR ein Foto in die Garage. Dort liegen eine JPEG-Datei und die Angaben zum Fahrzeug im privaten App-Speicher. Dazu gehören das Datum und optional Ort, Notizen, Favoriten oder Schätzwert. SPOTTR liest deinen GPS-Standort nicht aus. Importierte Bilder können vorhandene Metadaten enthalten. Kennzeichen und Gesichter bleiben sichtbar.
 
 Bei einem eigenen Scanton speichert die App eine lokale Kopie der ausgewählten Audiodatei. „SPOTTR-Ton wiederherstellen“ löscht die Kopie.
+
+## Wann greift SPOTTR auf GitHub zu?
+
+SPOTTR 1.7.0 hat erstmals die Android-Berechtigungen für Internet und Netzwerkstatus. Android vergibt diese beim Installieren. Du entscheidest in SPOTTR, ob du die Updatesuche einschaltest. Mit **Offline bleiben** ruft die App keine Versionsdatei ab, bis du selbst eine Prüfung startest oder die Automatik aktivierst. Die Kamera, die Erkennung und die Garage funktionieren auch ohne Internet.
+
+Bei jeder manuellen oder zugelassenen automatischen Suche liest SPOTTR eine kleine signierte Datei von `raw.githubusercontent.com`. Bei einem Download verbindet sich die App mit `github.com` und dem GitHub-Dienst `release-assets.githubusercontent.com`. Die Dienste sehen technisch bedingt unter anderem deine IP-Adresse, den Zeitpunkt, die angefragte Datei und die allgemeine Kennung `SPOTTR-Android`. Beim APK-Download ist die gewählte Ausgabe erkennbar. Die Updateanfragen enthalten keine Fotos, Fahrzeugdaten, Notizen, persönlichen IDs oder Angaben zu deiner installierten Version.
+
+Die automatische Suche läuft beim Öffnen. Intervall, letzte Prüfung und übersprungene Versionen speichert SPOTTR lokal. **Downloads nur im WLAN** gilt für APKs und Kataloge. Die Versionsdatei kann auch über mobile Daten geladen werden. Unter **Einstellungen → Zugriffe und Updates** kannst du die Suche ausschalten. Damit enden auch automatische Katalogupdates und Update-Benachrichtigungen.
+
+Für optionale Hinweise fragt SPOTTR ab Android 13 nach der Benachrichtigungsberechtigung. Bei der Installation einer direkt geladenen APK kann Android verlangen, dass du SPOTTR als Installationsquelle zulässt. Du kannst diese Freigabe anschließend in den Android-Einstellungen widerrufen. Nur die geprüfte APK erhält eine zeitlich begrenzte Lesefreigabe für die Installation. Zwischengespeicherte APKs räumt SPOTTR beim Start nach einem Tag auf.
 
 ## Woher stammt ein Foto?
 
