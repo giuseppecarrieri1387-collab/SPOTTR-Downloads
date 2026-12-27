@@ -1,6 +1,6 @@
 # APKs prüfen
 
-Beide Varianten von SPOTTR 1.7.0 tragen die Android-Paketkennung `de.spottr.app`, den Versionscode 10 und dasselbe Signaturzertifikat wie SPOTTR 1.6.0.
+Beide Varianten von SPOTTR 1.8.0 tragen die Android-Paketkennung `de.spottr.app`, den Versionscode 11 und dasselbe Signaturzertifikat wie SPOTTR 1.7.0.
 
 **SHA-256-Fingerabdruck des Android-Signaturzertifikats**
 
@@ -8,7 +8,7 @@ Beide Varianten von SPOTTR 1.7.0 tragen die Android-Paketkennung `de.spottr.app`
 82dc1dd510eb159e79bc382440c6a2dca8365b927f16b04ece061ac97710f921
 ```
 
-Der Fingerabdruck gehört zum Zertifikat. Die [SHA-256-Prüfsummen für die einzelnen APK-Dateien](https://github.com/giuseppecarrieri1387-collab/SPOTTR-Downloads/releases/download/v1.7.0/SHA256SUMS.txt) sind für die beiden Downloads verschieden. In den Android SDK Build Tools zeigt `apksigner verify --print-certs` mit dem Dateinamen der APK den Fingerabdruck an.
+Der Fingerabdruck gehört zum Zertifikat. Die [SHA-256-Prüfsummen für die einzelnen APK-Dateien](https://github.com/giuseppecarrieri1387-collab/SPOTTR-Downloads/releases/download/v1.8.0/SHA256SUMS.txt) sind für die beiden Downloads verschieden. In den Android SDK Build Tools zeigt `apksigner verify --print-certs` mit dem Dateinamen der APK den Fingerabdruck an.
 
 ## Updates ab 1.7.0
 

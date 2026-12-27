@@ -1,24 +1,24 @@
 SPOTTR-UPDATES-1
-BOngr1TsS9SON/CWcQjpWOAfuQr1BcdWsufzBKgXkupBGdbQWZpnXTWLX0iBEhtaIM1S24OSkwPebMzKyQB2BhpxWu6oyqaTyCBCoKMgyoMKlWAS58Kpug6CHXf23L2mKDhfgYNECIdBDFL4yAn7B8EQPQRAuCS/anTJk8TOlQVlvUmetDCwWCrqmelxbtTyCnkUxyqnlLMtlZjPhsJcX5lWeYAgRR5eJt/wEtoxoT2Ko0NeMDOsBHlxuGMv3HekV0nna7Kl+bAPrYLyRPiTJQY28qrShMBoj+CXIbLT0IC2tOSdSnioxT4R9ZB2ukWfh3PPlfObH7vE3B3/k34exLJ9ZM0c/MzpfQ5QKzzMSrMzlDmySnq8l6PKqU7R6a1X9RUvSf6hHtVOoVsHeoyCY/w9GQb0gfVz8GBrUDdy9dGlBwuEAUokzo2d0rMBOluFdj0bnu2cy7d63Z6+wpQ2wudQz1XG+CZ1KUTroJ/uKJTh+zzGGX0EUE0XWDYQVuSS
+DWU72FyEMVZ3QD6Yu+SQdLHsp2nOytZ0Nign2VcumMARWAJTZGDxm3uPnPxaipKEq2PVHaGUWZObMfO3lPJqac/mnnYFuHDmEZI3THdGCgFornoARQsRddVo2bcgG8QFykZl7K4ye5lnNXKqerwRGTMiHUNqYcMgj+4+foE+L3whCS6BD8+VmRYkIjhO7IGjreVFtIKqsgeHs8xF6EV+XJ/4OdZL5P7tqw9vcZgfMx0X7zr2QXtVHOLti67RjytQQ6MgNFfB3Bmgxj4hMa/1MaEW3xhnAyJRkkwHWbH8uP6DI5wBTaBwDd7i1U1XF1iKDumWnu3/kPSXhpeEAlUDB6MM5AkGtwfv5ZRqXUsGJ62t/aC3707ptijCMsINgDkEBgByhl9CQcIBgWr7b4rgah7kl96RfgiPyK3u2+TRi/VJXlwygYcRK+0B5dOomNG8oCGDMsszARv/2Nib+iwIRXyleWRhUwtUGAW22+8yExI6Ab19m0SB+Bomba/SHp93
 {
   "package": "de.spottr.app",
-  "code": 10,
-  "version": "1.7.0",
-  "notes": "SPOTTR prüft auf Wunsch beim Öffnen, ob es neue Versionen gibt. Wähle die passende APK direkt in der App, aktiviere WLAN-Downloads und aktualisiere den Katalog unabhängig davon.",
+  "code": 11,
+  "version": "1.8.0",
+  "notes": "Neu im Scanner und Atlas sind 55 Motorräder, 34 Motorroller und 11 Dreiräder. Wähle die Fahrzeugart, entdecke vier Piaggio-Ape-Modelle und sammle vier neue Abzeichen.",
   "full": {
-    "bytes": 113956943,
-    "sha256": "b14f0efcccabff40c361f5d97bc0461380304bc45bee61293bd4f18fafcc7c17"
+    "bytes": 114334047,
+    "sha256": "511b91d9870cd40218873b047962be5f26aa3324d2b2b941e673c10898ab4ceb"
   },
   "compact": {
-    "bytes": 17639336,
-    "sha256": "2c932c14be7b02d8bfcaa0b7a100cdcfbe677ac67eace74eb3766bd38b16c4da"
+    "bytes": 17975480,
+    "sha256": "b4e622d205c57a6f30c7426170d67647b3058e3faf113e89b16597e901247f3c"
   },
   "catalog": {
-    "bytes": 9727862,
-    "sha256": "3d35ad009b3bb247a6674e674083fe1ce022fd1b80d988e05b70719d9e6d12e5",
-    "version": 3,
-    "minCode": 7,
-    "tag": "v1.7.0",
-    "notes": "IVECO Daily 4x4 und 15 weitere Nutzfahrzeuge. Enthält auch die Ergänzungen aus Katalog 2."
+    "bytes": 9969904,
+    "sha256": "516c1cb92c69faa71b0c80372989b1fec9ba03872b174a980c4b0d6e4c10a59c",
+    "version": 4,
+    "minCode": 11,
+    "tag": "v1.8.0",
+    "notes": "100 neue Modellreihen mit Motorrädern, Motorrollern und Dreirädern, darunter Piaggio Ape 50, TM, Classic und Calessino."
   }
 }

@@ -31,3 +31,9 @@ Die Grafiken für Scanner, Pokal und Garage sowie der Standard-Scanton wurden f�
 ### SPOTTR Atlas und Spielregeln
 
 Das Markenland dient der Sortierung nach der historischen Herkunft einer Marke. Es kann vom Herstellungsland eines konkreten Fahrzeugs oder vom Sitz des heutigen Eigentümers abweichen. Fahrzeugklassen sind vereinfachte Gruppen der Karosserieangaben. Die Seltenheitsstufen sind eigene Spielregeln. Der Oldtimer-Filter verwendet 30 Jahre als Altersgrenze und ersetzt keine technische oder amtliche Einstufung. Die Quellenhinweise benutzen den vorhandenen CLIP-Bildencoder. Ihre Zuverlässigkeit wurde bislang nicht in einer repräsentativen Studie gemessen.
+
+### Motorräder, Roller und Dreiräder in Katalog 4
+
+Die 100 neuen Reihen enthalten 107 Vergleichsvarianten mit eigenen Kurztexten. Technische Werte gehören zur angegebenen Ausführung und können je nach Land und Modelljahr abweichen. Unbekannte Werte bleiben offen. Zur Einordnung helfen zum Beispiel die Artikel zur [Piaggio Ape](https://de.wikipedia.org/wiki/Piaggio_Ape), zur [Vespa PX](https://de.wikipedia.org/wiki/Vespa_PX) und zur [BMW S 1000 RR](https://de.wikipedia.org/wiki/BMW_S_1000_RR).
+
+Zusätzliche CLIP-Vergleiche nutzen numerische Merkmale von 58 Fahrzeugaufnahmen aus Wikimedia Commons. Die Originalfotos werden nicht mitgeliefert. Unter **Daten und Lizenzen → Motorräder, Roller und Dreiräder** stehen die Links zu den Dateiseiten mit Urhebern und Lizenzen. Die Erkennung erfolgt auf dem Gerät. Bei ähnlichen Modellen und Aufbauten ist eine manuelle Prüfung besonders wichtig.

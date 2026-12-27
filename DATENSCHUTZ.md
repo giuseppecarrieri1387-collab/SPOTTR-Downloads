@@ -1,4 +1,4 @@
-# Deine Daten in SPOTTR 1.7.0
+# Deine Daten in SPOTTR 1.8.0
 
 ## Was bleibt auf dem Handy?
 
@@ -12,7 +12,7 @@ Bei einem eigenen Scanton speichert die App eine lokale Kopie der ausgewählten 
 
 ## Wann greift SPOTTR auf GitHub zu?
 
-SPOTTR 1.7.0 hat erstmals die Android-Berechtigungen für Internet und Netzwerkstatus. Android vergibt diese beim Installieren. Du entscheidest in SPOTTR, ob du die Updatesuche einschaltest. Mit **Offline bleiben** ruft die App keine Versionsdatei ab, bis du selbst eine Prüfung startest oder die Automatik aktivierst. Die Kamera, die Erkennung und die Garage funktionieren auch ohne Internet.
+Seit Version 1.7.0 hat SPOTTR die Android-Berechtigungen für Internet und Netzwerkstatus. Android vergibt diese beim Installieren. Du entscheidest in SPOTTR, ob du die Updatesuche einschaltest. Mit **Offline bleiben** ruft die App keine Versionsdatei ab, bis du selbst eine Prüfung startest oder die Automatik aktivierst. Die Kamera, die Erkennung und die Garage funktionieren auch ohne Internet.
 
 Bei jeder manuellen oder zugelassenen automatischen Suche liest SPOTTR eine kleine signierte Datei von `raw.githubusercontent.com`. Bei einem Download verbindet sich die App mit `github.com` und dem GitHub-Dienst `release-assets.githubusercontent.com`. Die Dienste sehen technisch bedingt unter anderem deine IP-Adresse, den Zeitpunkt, die angefragte Datei und die allgemeine Kennung `SPOTTR-Android`. Beim APK-Download ist die gewählte Ausgabe erkennbar. Die Updateanfragen enthalten keine Fotos, Fahrzeugdaten, Notizen, persönlichen IDs oder Angaben zu deiner installierten Version.
 
