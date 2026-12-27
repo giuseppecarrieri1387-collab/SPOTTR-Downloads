@@ -27,3 +27,7 @@ Die Beispielfotos werden unter der [Unsplash-Lizenz](https://unsplash.com/licens
 [Mercedes-AMG GT](https://images.unsplash.com/photo-1553440569-bcc63803a83d) · [Chevrolet Camaro](https://images.unsplash.com/photo-1552519507-da3b142c6e3d) · [McLaren 720S](https://images.unsplash.com/photo-1542362567-b07e54358753) · [Fiat 500](https://images.unsplash.com/photo-1549317661-bd32c8ce0db2) · [Ford Mustang](https://images.unsplash.com/photo-1494905998402-395d579af36f) · [Bugatti Chiron](https://images.unsplash.com/photo-1544636331-e26879cd4d9b)
 
 Die Grafiken für Scanner, Pokal und Garage sowie der Standard-Scanton wurden für die App erzeugt.
+
+### SPOTTR Atlas und Spielregeln
+
+Das Markenland dient der Sortierung nach der historischen Herkunft einer Marke. Es kann vom Herstellungsland eines konkreten Fahrzeugs oder vom Sitz des heutigen Eigentümers abweichen. Fahrzeugklassen sind vereinfachte Gruppen der Karosserieangaben. Die Seltenheitsstufen sind eigene Spielregeln. Der Oldtimer-Filter verwendet 30 Jahre als Altersgrenze und ersetzt keine technische oder amtliche Einstufung. Die Quellenhinweise benutzen den vorhandenen CLIP-Bildencoder. Ihre Zuverlässigkeit wurde bislang nicht in einer repräsentativen Studie gemessen.

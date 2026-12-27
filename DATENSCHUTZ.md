@@ -1,4 +1,4 @@
-# Deine Daten in SPOTTR 1.5.0
+# Deine Daten in SPOTTR 1.6.0
 
 ## Was bleibt auf dem Handy?
 
@@ -9,6 +9,12 @@ Das optionale Dauerlicht läuft nur während des geöffneten Kamera-Scanners. De
 Erst beim Speichern übernimmt SPOTTR ein Foto in die Garage. Dort liegen eine JPEG-Datei und die Angaben zum Fahrzeug im privaten App-Speicher. Dazu gehören das Datum und optional Ort, Notizen, Favoriten oder Schätzwert. SPOTTR liest deinen GPS-Standort nicht aus. Importierte Bilder können vorhandene Metadaten enthalten. Kennzeichen und Gesichter bleiben sichtbar.
 
 Bei einem eigenen Scanton speichert die App eine lokale Kopie der ausgewählten Audiodatei. „SPOTTR-Ton wiederherstellen“ löscht die Kopie.
+
+## Woher stammt ein Foto?
+
+Die App vergleicht Bildmerkmale lokal mit Beschreibungen von echten Fahrzeugen, Spielen, Webseiten und Bildschirmen. Bei der Auswahl eines Galeriefotos prüft sie zusätzlich das Bildformat und, sofern vorhanden, EXIF-Hinweise wie Kameramodell, Belichtungszeit und Aufnahmesoftware. Diese Hinweise können falsch liegen und sind kein Echtheitsnachweis. SPOTTR liest für diese Funktion keine Standortdaten aus. Es findet keine Rückwärtssuche im Internet statt.
+
+Die gewählte Quelle und der Zeitpunkt einer Titelbildauswahl stehen im Eintrag des Fahrzeugs und werden mit der Garage gesichert. Für exakte Dubletten verwendet SPOTTR lokal einen SHA-256-Prüfwert des gespeicherten JPEGs. Dieser Wert wird beim Wiederherstellen berechnet. Anders komprimierte, beschnittene oder bearbeitete Kopien können unerkannt bleiben. Die Punkte und Abzeichen berechnet SPOTTR lokal aus deiner Garage. Es gibt keine öffentliche Rangliste.
 
 ## Wann kommen andere Dienste ins Spiel?
 
